@@ -1,0 +1,202 @@
+[#1] Które z poniższych są zadaniami uczenia maszynowego?
+>>> a) Klasyfikacja
+b) Redukcja
+c) Dedukcja
+>>> e) Grupowanie
+>>> f) Aproksymacja
+
+[#2] W procesie decyzyjnym Markowa ^^<X, A, r, d>^^
+a) ^^X^^ jest zbiorem operacji
+b) ^^A^^ jest zbiorem agentów
+>>> c) ^^r^^ jest funkcją wzmocnienia
+d) ^^d^^ jest mapowaniem między agentami a stanami
+
+[#3] W algorytmie Q-learning różnica wartości funkcji Q jest obliczana ze wzoru $$D := r_t + ? - Q_t(x_t, a_t)$$ W miejscu ^^?^^ powinna być formuła:
+a) ^^\gamma~max_a Q_t(x_{t - 1}, a)^^
+b) ^^\gamma~max_t Q_t(x_{t + 1}, a_t)^^
+>>> c) ^^\gamma~max_a Q_t(x_{t + 1}, a)^^
+d) ^^max_a Q_t(x_{t - 1}, a_{t - 1})^^
+
+[#4] W standardowym podejściu kompleks ^^k = <s_1, s_2, ..., s_n>^^ pokrywa przykład ^^x^^ wtw. gdy:
+a) istnieje selektor pokrywający ^^x^^
+b) większość selektorów pokrywa ^^x^^
+>>> c) każdy selektor pokrywa ^^x^^
+d) żadna z powyższych
+
+[#5] Scharakteryzuj algorytmy AQ i CN2:
+a) w CN2 zawsze są kompleksy dokładne
+>>> b) w AQ jest wykorzystywana jest metoda LEF
+>>> c) AQ jest pokrywaniem sekwencyjnym
+d) w obu algorytmach reguły są nieuporządkowane
+
+[#6] strategia epsilon zachłanna służy do:
+>>> a) maksymalizacji zysków
+b) eksploracji środowiska
+c) minimalizacji strat
+d) uczenia sieci neuronowych
+
+[#7] Reguly uporządkowane:
+>>> a) na końcu zawsze jest reguła domyślna
+b) pojawia sie problem z wieloma regulami pokrywającymi przykład
+c) po kazdej regule jest klauzula "w przeciwnym przypadku"
+d) kolejność jest istotna
+
+[#8] Algorytm C4.5 = ID3 + ...:
+>>> a) atrybuty ciągłe
+>>> b) przycinanie drzewa
+c) gain ratio zamiast gain
+d) uwzględnianie kosztu wyznaczenia … ?
+
+[#9] Dyskretyzacja typu "equal frequency" przekształca atrybuty ciągłe na nominalne :
+a) binarne
+b) o równej częstotliwości
+>>> c) z przedziałami o równej liczności przykładów
+d) z przedziałami o równej szerokości
+
+[#10] Przyrost informacji dla przykładów S i atrybutu a
+>>>A) Zależy od liczności dziedziny atrybutu A) 
+>>>B) Służy do wyboru testu w wierzchołku podczas uczenia się drzew decyzyjnych.
+>>>C) Reprezentuje redukcję entropii po wyborze atrybutu A) 
+D) Nie zależy od liczności dziedziny atrybutu A) 
+
+[#11] Algorytm C4.5 = ID3 + ...
+>>>A) Gain Ratio zamiast Gain
+>>>B) Uwzględnienie kosztu atrybutów
+>>>C) Atrybuty ciągłe
+D) Uwzględnienie atrybutów hierarchicznych
+
+[#12] Algorytm pokrywania sekwencyjnego ma postać:
+R := Ø;   //Zbiór reguł
+P := T;  //Zbiór niepokrytych przykładów
+WHILE * DO
+  ...
+RETURN R
+W miejscu gwiazdki powinno być:
+A) R = Ø
+B) P = Ø
+>>>C) P <> Ø
+D) R <> Ø
+
+[#13] W procesie decyzyjnym Markowa <X, A, r, d>
+>>>A) r reprezentuje nagrodę 
+B) X jest zbiorem operacji
+C) A jest zbiorem agentów
+D) d jest mapowaniem między agentami a stanami
+
+[#14] Przestrzeń wersji VSH,T względem przestrzeni hipotez H i przykładów treningowych T ...
+A)  zawiera kolejne wersje hipotezy coraz lepiej pasujące do T.
+>>>B)  Jest podzbiorem H.
+C)  = {(h, t): Consistent(h, t)}
+>>>D)  zawiera hipotezy zgodne z T.
+
+[#15] Po konwersji drzewa x do reguł
+[link](https://wiki.iiet.pl/lib/exe/fetch.php?t=1612175542&w=442&h=266&tok=e05e4f&media=studia:przedmioty:maszynowe:drill_1.png).
+A) Otrzymamy 7 reguł
+>>>B) Otrzymamy 5 reguł 
+>>>C) Reguły będą miały max 2 testy w przesłance 
+D) Ostatnia zostanie wygenerowana reguła domyślna
+
+[#16] Poniższy rysunek
+[link](https://wiki.iiet.pl/lib/exe/fetch.php?t=1612175542&w=499&h=130&tok=ded66f&media=studia:przedmioty:maszynowe:drill_2.png).
+A) charakteryzuje zmiany wartości funkcji Q w zależności od czasu.
+B) przedstawia zmieniającą się liczbę błędów klasyfikacji podczas uczenia się drzewa decyzyjnego.
+C) przedstawia zmiany wartości strategii w czasie.
+>>>D) przedstawia ślad aktywności stanu x w zależności od czasu. 
+
+[#17] Eksploracja
+A) pozwala na wyszukiwanie reguł najlepiej pasujących do danych uczących.
+>>>B) to metoda zdobywania wiedzy o środowisku w uczeniu ze wzmocnieniem
+>>>C)  może być probabilistyczna lub licznikowA)  ++++@
+D)  to metoda przeszukiwania przestrzeni hipotez podczas indukcji drzew decyzyjnych.
+
+[#18] W standardowym podejściu kompleks k = <s1, s2, ..., sn> pokrywa przykład x wtw. gdy
+A) Żadna z pozostałych
+>>>B) Każdy selektor pokrywa x 
+C) Większość selektorów pokrywa xs
+D) Istnieje selektor pokrywający x
+
+[#19] Indukcyjne programowanie logiczne ma następujące zalety:
+A) Ma mniejszą złożoność od indukcji reguł.
+>>>B) Pozwalają na generowanie reguł ze zmiennymi.
+C) Używa logik modalnych do reprezentacji wiedzy dziedzinowej.
+>>>D) Pozwala uwzględniać zależności strukturalne w dziedzinie.
+
+[#20] Algorytm List-Then-Eliminate ma następujące wady:
+A) Nie działa dla atrybutów nominalnych
+B) Jest częściowo rozstrzygalny
+C) Wybiera najbardziej specyficzne hipotezy
+>>>D) Wymaga wylistowania wszystkich hipotez
+
+[#21] W algorytmie Q-learning różnica wartości funkcji Q jest obliczana ze wzoru: D := rt+ ? - Qt(xt, at).
+W miejscu ? powinna być formuła:
+>>>A) γ maxa Qt(xt+1, a)
+B) γ maxt Qt(xt+1, at)
+C) γ maxa Qt(xt-1, a)
+D) maxa Qt(xt+1, at-1)γ
+
+[#22] Jak można poradzić sobie stosując uczenie ze wzmocnieniem w środowisku bez własności Markowa?
+A) Nie da się tego zrobić
+>>>B) Można użyć okna czasowego uwzględniającego kilka obserwacji
+C) Należy uwzględnić więcej akcji
+D) Stan powinien być opisywany dodatkowo wersją strategii
+
+[#23] Jeśli obiekt należy do brzegu zbioru przybliżonego, to oznacza iż:
+A) Należy do danego pojęcia.
+>>>B) Nie wiemy czy należy do danego pojęcia.
+C) Jest on rozmyty
+D) Nie należy do danego pojęcia.   
+
+[#24] Czym się różni semantyka od syntaktyki dla drzewa decyzyjnego?
+A) Niczym
+B) Syntaktyka określa składnię przykładów a semantyka znaczenie przykładów
+C) Syntaktyka określa wartość hipotezy a semantyka budowę drzewa
+>>>D) Semantyka określa wartość hipotezy a syntaktyka budowę drzewa
+E) Syntaktyka określa składnię danych uczących a semantyka znaczenie danych uczących
+
+[#25] Entropia dla kategorii C={0, 1} jest najniższa gdy
+>>>A) Pr(c=0) = 1, Pr(c=1)=0
+B) Pr(c=0) = 0, Pr(c=1)=0
+C) Pr(c=0) = 1/2, Pr(c=1)=1/2
+>>>D) Pr(c=0) = 0, Pr(c=1)=1
+
+[#26] Wskaż wszystkie rodzaje testów w drzewie decyzyjnym
+A) Testy probabilistyczne
+>>>B) Testy równościowe
+>>>C) Testy nierównościowe
+>>>D) Testy przynależnościowe
+>>>E) Testy tożsamościowe
+
+[#27] Które kompleksy należą jeszcze do przestrzeni wersji z ograniczeniem specyficznym <Słońce, Ciepło, ?, Silny> i ogólnym <Słońce, ?, ?, ?>, <?, Ciepło, ?, ?>
+>>>A) <Słońce, Ciepło, ?, ?>
+>>>B) <?, Ciepło, ?, Silny>
+>>>C) <Słońce, ?, ?, Silny>
+D) <Słońce, Ciepło, Duża, Silny>
+
+[#28] Ile elementów będzie miało przecięcie zbiorów kompleksów {<1,?,?>, <?,1,?>} i {<?,?,1>}
+>>>A) 2
+B) 0
+C) 3
+D) 1
+
+[#29] W algorytmie C4.5 aby otrzymać bardziej poprawną wiedzę lepiej
+A) nie używać cech ciągłych, ponieważ ten algorytm ich nie obsługuje
+B) zdyskretyzować cechy ciągłe przed uczeniem
+>>>C) użyć wbudowanego mechanizmu obsługującego cechy ciągłe
+
+[#30] Jeśli atrybuty a1 i a2 oraz kategoria c maja dziedziny {0,1} to ile wierzchołków będzie miało drzewo decyzyjne odpowiadające regule IF a=1 OR a2=1 THEN c=1? Należy uwzględnić również liście z kategoriami.
+A) 7
+B) 3
+>>>C) 5
+D) 2
+
+[#31] Przyrost informacji dla przykładów S i atrybutu a
+>>>A) Zależy od liczności dziedziny atrybutu A) 
+>>>B) Służy do wyboru testu w wierzchołku podczas uczenia się drzew decyzyjnych.
+>>>C) Reprezentuje redukcję entropii po wyborze atrybutu A) 
+D) Nie zależy od liczności dziedziny atrybutu A)
+
+<options> {
+  "format": "2.1",
+  "mathjax": true,
+  "markdown": true
+}
